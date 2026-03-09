@@ -1,0 +1,14 @@
+# Build artifacts
+*.pyc
+__pycache__/
+
+# Generated binaries (EDID is embedded in the setup script)
+dp1-uw120.bin
+
+# Editor files
+*.swp
+*~
+.vscode/
+
+# Claude
+.claude/
